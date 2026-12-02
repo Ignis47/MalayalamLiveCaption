@@ -18,8 +18,10 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+      - name: Install Android SDK packages
+        run: |
+          yes | sdkmanager --licenses > /dev/null 2>&1 || true
+          sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0"
 
       - name: Setup Gradle Wrapper
         uses: gradle/actions/setup-gradle@v3
@@ -34,4 +36,3 @@ jobs:
         with:
           name: MalayalamLiveCaption-APK
           path: app/build/outputs/apk/debug/app-debug.apk
-
