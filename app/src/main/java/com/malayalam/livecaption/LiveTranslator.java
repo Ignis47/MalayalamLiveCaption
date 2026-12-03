@@ -17,7 +17,7 @@ import okhttp3.Response;
 
 public class LiveTranslator {
 
-    private static final String API_KEY = "YOUR_ACTUAL_GEMINI_API_KEY";
+    private static final String API_KEY = "AQ.Ab8RN6J13SHEdqS2XE5v8iMYHPvAXVQWyDpKPZ8TcO31GWoMfg";
     private static final String ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent";
 
     private final OkHttpClient client = new OkHttpClient();
