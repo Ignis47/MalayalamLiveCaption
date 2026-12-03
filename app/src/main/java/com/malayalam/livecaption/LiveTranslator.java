@@ -36,11 +36,11 @@ public class LiveTranslator {
 
         try {
             JSONObject inlineData = new JSONObject();
-            inlineData.put("mime_type", "audio/wav");
+            inlineData.put("mimeType", "audio/wav");
             inlineData.put("data", base64Audio);
 
             JSONObject audioPart = new JSONObject();
-            audioPart.put("inline_data", inlineData);
+            audioPart.put("inlineData", inlineData);
 
             JSONObject textPart = new JSONObject();
             textPart.put("text", prompt);
